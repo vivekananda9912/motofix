@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MotoFix | Book Service</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<!-- Back Button -->
+
+<button class="back-btn" onclick="window.location.href='welcome_.html'">
+
+← Back
+
+</button>
+
+<div class="booking-container">
+
+<div class="left-panel">
+
+<h1>🏍 MotoFix</h1>
+
+<p class="tagline">
+
+Premium Bike Service Booking
+
+</p>
+
+<img
+class="bike-image"
+src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80">
+
+<div class="info-card">
+
+<h3>Why MotoFix?</h3>
+
+<ul>
+
+<li>✔ Certified Mechanics</li>
+
+<li>✔ Genuine Spare Parts</li>
+
+<li>✔ Transparent Pricing</li>
+
+<li>✔ Same Day Appointment</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<div class="right-panel">
+
+<h2>Book Your Service</h2>
+
+<p class="subtitle">
+
+Complete the details below
+
+</p>
+<form id="bookingForm">
+
+Owner Name
+
+</label>
+
+<input
+type="text"
+id="owner"
+placeholder="Enter your full name">
+
+<label>
+
+Phone Number
+
+</label>
+
+<input
+type="tel"
+id="phone"
+placeholder="8008466064">
+
+<label>
+
+Email Address
+
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="example@gmail.com">
+
+<label>
+
+Bike Registration Number
+
+</label>
+
+<input
+type="text"
+id="bike"
+placeholder="TS09AB1234">
+
+<label>
+
+Bike Brand
+
+</label>
+
+<select id="brand">
+
+<option value="">Select Brand</option>
+
+<option>Honda</option>
+
+<option>Hero</option>
+
+<option>TVS</option>
+
+<option>Bajaj</option>
+
+<option>Yamaha</option>
+
+<option>KTM</option>
+
+<option>Royal Enfield</option>
+
+<option>Suzuki</option>
+
+<option>other</option>
+
+</select>
+
+<label>
+
+Select Service
+
+</label>
+
+<select id="service">
+
+<option>General Service</option>
+
+<option>Oil Change</option>
+
+<option>Brake Inspection</option>
+
+<option>Engine Diagnostics</option>
+
+<option>Chain & Sprocket Service</option>
+
+<option>Tyre Replacement</option>
+
+<option>Battery Check</option>
+
+<option>Full Bike Inspection</option>
+
+<option>other</option>
+
+
+</select>
+
+<label>
+
+Choose Service Center
+
+</label>
+
+<select id="center">
+
+<option>Hyderabad</option>
+
+<option>Secunderabad</option>
+
+<option>Kukatpally</option>
+
+<option>Gachibowli</option>
+
+<option>LB Nagar</option>
+
+<option>Madhapur</option>
+
+</select>
+
+<label>
+
+Service Date
+
+</label>
+
+<input
+type="date"
+id="serviceDate">
+
+<label>
+
+Preferred Time
+
+</label>
+
+<select id="time">
+
+<option>09:00 AM</option>
+
+<option>10:00 AM</option>
+
+<option>11:00 AM</option>
+
+<option>12:00 PM</option>
+
+<option>01:00 PM</option>
+
+<option>02:00 PM</option>
+
+<option>03:00 PM</option>
+
+<option>04:00 PM</option>
+
+<option>05:00 PM</option>
+
+</select>
+
+<div class="buttons">
+
+<button
+type="button"
+class="book-btn"
+onclick="bookService()">
+
+Book Appointment
+
+</button>
+
+<button
+type="reset"
+class="clear-btn">
+
+Clear Form
+
+</button>
+
+</div>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

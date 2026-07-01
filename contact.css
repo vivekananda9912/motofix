@@ -1,0 +1,192 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1800&q=80");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+}
+
+body::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.70);
+
+    z-index:0;
+
+}
+
+/* Back Button */
+
+.back-btn{
+
+    position:fixed;
+
+    top:20px;
+    left:20px;
+
+    background:#ff9800;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    z-index:1000;
+
+}
+
+.back-btn:hover{
+
+    background:#fb8c00;
+
+    transform:translateY(-3px);
+
+}
+
+/* Contact Section */
+
+.contact{
+
+    position:relative;
+
+    z-index:1;
+
+    width:90%;
+
+    max-width:700px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+
+}
+
+.contact h1{
+
+    color:#FFD54F;
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    color:#dddddd;
+
+    margin-bottom:30px;
+
+    font-size:17px;
+
+}
+
+.contact-card{
+
+    text-align:left;
+
+}
+
+.contact-card h2{
+
+    color:#ff9800;
+
+    margin-top:20px;
+
+    margin-bottom:8px;
+
+    font-size:24px;
+
+}
+
+.contact-card p{
+
+    color:#f2f2f2;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.contact{
+
+padding:25px;
+
+}
+
+.contact h1{
+
+font-size:32px;
+
+}
+
+.contact-card h2{
+
+font-size:20px;
+
+}
+
+.contact-card p{
+
+font-size:15px;
+
+}
+
+.back-btn{
+
+padding:10px 18px;
+
+}
+
+}
